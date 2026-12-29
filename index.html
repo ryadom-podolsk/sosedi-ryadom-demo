@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7958b8"><meta name="description" content="Соседи рядом — закрытое сообщество вашего дома"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><title>Соседи рядом</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f7f5f8"><meta name="description" content="Соседи рядом — закрытое сообщество вашего дома"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><title>Соседи рядом</title>
 <style>
 
 :root{
@@ -161,6 +161,24 @@ body{background:#f7f5f8!important;color:#302b36!important}
 .nav{background:rgba(255,255,255,.96)!important;box-shadow:0 4px 16px rgba(57,47,67,.05)!important}
 .nav button.active{color:#705b91!important}
 .field input:focus,.field textarea:focus,.field select:focus{box-shadow:0 0 0 3px rgba(121,88,184,.12)!important}
+\n
+/* Исправление первого экрана знакомства: светлый фон и читаемые кнопки */
+#screen > .hero[style]{
+ background:linear-gradient(145deg,#f1ebf8 0%,#e8def3 100%)!important;
+ color:#302b36!important;
+ border:1px solid #e5dced!important;
+ border-radius:26px!important;
+ padding:26px 20px 24px!important;
+ margin:10px 0 14px!important;
+ box-shadow:none!important;
+}
+#screen > .hero[style] .eyebrow{color:#705b91!important}
+#screen > .hero[style] h1{color:#302b36!important}
+#screen > .hero[style] p{color:#625b69!important;font-size:15px!important;line-height:1.55!important}
+#screen > .card .btn.ghost{
+ background:#f3eef8!important;color:#705b91!important;
+ border:1px solid #e6ddec!important;box-shadow:none!important;
+}
 \n</style></head><body><main class="app"><header class="top"><div class="brand"><div class="logo" aria-label="Логотип"></div><span>Соседи рядом</span></div><div style="display:flex;align-items:center;gap:9px"><button class="notify-trigger" data-tab="notifications" aria-label="Уведомления"><span class="notify-icon" aria-hidden="true">🔔</span><span class="notify-label">Уведомления</span><span class="notify-dot hidden" id="notifyBadge"></span></button><span class="pill" id="demoTag">ДЕМО-РЕЖИМ</span></div></header><section id="screen"></section><div id="navWrap" class="hidden"><nav class="nav"><button data-tab="feed" class="active"><span>⌂</span>Лента</button><button data-tab="board"><span>▤</span>Объявления</button><button data-tab="chat"><span>☏</span>Чаты</button><button data-tab="profile"><span>☺</span>Профиль</button></nav></div></main>
 <script>
 (()=>{'use strict';const KEY='sosedi_pwa_demo_v1';let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}};const defaults={step:'intro',introSeen:false,introPage:0,phone:'',name:'',address:'',request:'',approved:false,tab:'feed',posts:[],helpItems:[],showHelpComposer:false,helpMode:'need',events:[],showEventComposer:false,polls:[],votedPolls:{},showPollComposer:false,boardFilter:'Все',boardSearch:'',showComposer:false,chats:[],chatDraft:'',profileEdit:false,notifications:[],notificationPrefs:{post:true,chat:true,event:true,poll:true,help:true,report:true},reports:[],showReportComposer:false};state={...defaults,...state};state.reports=Array.isArray(state.reports)?state.reports:[];state.notifications=Array.isArray(state.notifications)?state.notifications:[];const $=s=>document.querySelector(s);const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const maskPhone=s=>{const d=String(s||'').replace(/\\D/g,'');return d.length<7?'Номер скрыт':`+${d.slice(0,1)} ${d.slice(1,4)} ***-${d.slice(-2)}`};const screen=$('#screen');const addNotice=(type,title,message,target)=>{state.notificationPrefs=state.notificationPrefs&&typeof state.notificationPrefs==='object'?state.notificationPrefs:{post:true,chat:true,event:true,poll:true,help:true,report:true};if(state.notificationPrefs[type]===false)return;state.notifications=Array.isArray(state.notifications)?state.notifications:[];state.notifications.unshift({id:String(Date.now())+Math.random().toString(16).slice(2,6),type,title,message,target,created:new Date().toLocaleString('ru-RU'),read:false});state.notifications=state.notifications.slice(0,60)};const unreadCount=()=>state.notifications.filter(n=>!n.read).length;
