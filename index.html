@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7958b8"><meta name="description" content="Соседи рядом — закрытое сообщество вашего дома"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><title>Соседи рядом</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#a997c2"><meta name="description" content="Соседи рядом — закрытое сообщество вашего дома"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><title>Соседи рядом</title>
 <style>
 
 :root{
@@ -128,24 +128,24 @@ button:focus-visible{outline:3px solid #b7a8ff;outline-offset:2px}
 .neighbors-summary{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:15px;margin:14px 0 20px;box-shadow:var(--shadow)}.neighbors-summary-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:16px;background:#f0e8ff;font-size:24px;flex:none}.neighbors-summary b,.neighbors-summary span{display:block}.neighbors-summary b{font-size:14px;line-height:1.35}.neighbors-summary span{font-size:11px;color:var(--muted);margin-top:4px}.neighbor-card{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:19px;padding:14px;box-shadow:var(--shadow)}.neighbor-avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#a984f5,#7041d1);color:white;font-size:15px;font-weight:850;flex:none}.neighbor-info{min-width:0;flex:1}.neighbor-info b,.neighbor-info span{display:block}.neighbor-info b{font-size:14px}.neighbor-info span{font-size:11px;color:var(--muted);margin-top:4px}.neighbor-you{font-size:10px;font-weight:800;color:var(--purple);background:#f1eaff;border-radius:99px;padding:6px 9px}.neighbors-empty{margin:14px 0;background:#faf8fe;border:1px dashed #d9c9f2;border-radius:20px;padding:20px;text-align:center}.neighbors-empty .emoji{font-size:30px}.neighbors-empty h2{font-size:16px;margin:9px 0 6px}.neighbors-empty p{font-size:12px;line-height:1.55;color:var(--muted)}.neighbors-privacy{font-size:12px;line-height:1.5}
 .rules-list{display:grid;gap:10px;margin:14px 0}.rule-card{display:flex;gap:13px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:19px;padding:15px;box-shadow:0 6px 18px rgba(61,35,112,.045)}.rule-icon{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:14px;background:#f1eaff;font-size:21px}.rule-card b{display:block;font-size:14px;margin:1px 0 5px}.rule-card p{font-size:12px;line-height:1.5}.rules-ack{margin-top:16px}.rules-ack .small{margin-top:6px;line-height:1.45}
 
-/* Возврат насыщенной фирменной фиолетовой палитры */
+/* Мягкая приглушённая лавандовая палитра */
 :root{
- --purple:#7138d7;--purple2:#9b65f4;--purple3:#eee5ff;
- --ink:#211b35;--muted:#817b91;--bg:#f7f4fc;--card:#fff;
- --line:#ece7f4;--green:#159b75;--shadow:0 12px 32px rgba(61,35,112,.09);
+ --purple:#806b9f;--purple2:#a997c2;--purple3:#eee9f5;
+ --ink:#292536;--muted:#817b8d;--bg:#f8f6fa;--card:#fff;
+ --line:#ece8f0;--green:#159b75;--shadow:0 10px 28px rgba(67,52,88,.07);
 }
-body{background:radial-gradient(ellipse at 50% -12%,#e9dcff 0,transparent 42%),var(--bg)!important;color:var(--ink)}
-.logo{background:linear-gradient(145deg,#a875ff,#6226c8)!important;box-shadow:0 8px 19px #7138d744!important}
-.btn{background:linear-gradient(135deg,var(--purple2),var(--purple))!important;box-shadow:0 7px 16px #7138d72b!important}
-.btn.secondary,.nav button.active,.pill,.profile-member,.neighbor-you{background:#eee5ff!important;color:#6732c6!important}
-.feed-hero,.board-hero,.profile-hero,.notify-hero,.hero[style]{background:linear-gradient(130deg,#9a6af0 0%,#7138d7 58%,#5523b5 100%)!important;box-shadow:0 15px 30px rgba(91,45,174,.22)!important}
+body{background:radial-gradient(ellipse at 50% -12%,#f0ebf6 0,transparent 44%),var(--bg)!important;color:var(--ink)}
+.logo{background:linear-gradient(145deg,#b7a7d0,#8976aa)!important;box-shadow:0 6px 15px rgba(111,91,145,.18)!important}
+.btn{background:linear-gradient(135deg,#ad9bc7,#8875aa)!important;box-shadow:0 6px 14px rgba(111,91,145,.16)!important}
+.btn.secondary,.nav button.active,.pill,.profile-member,.neighbor-you{background:#eee9f5!important;color:#75618f!important}
+.feed-hero,.board-hero,.profile-hero,.notify-hero,.hero[style]{background:linear-gradient(130deg,#b8a9d1 0%,#9c8ab9 58%,#85739f 100%)!important;box-shadow:0 12px 25px rgba(91,75,116,.14)!important}
 .hero[style] h1,.hero[style] p,.hero[style] .eyebrow{color:#fff!important}
-.hero[style] p{color:#f1eaff!important}
+.hero[style] p{color:#faf8fc!important}
 .quick,.feed-card,.board-list,.card,.house,.rule-card,.profile-card{box-shadow:var(--shadow)!important}
-.feed-avatar,.profile-house-icon,.profile-field-icon,.house-icon,.rule-icon{background:#f0e8ff!important;color:#7138d7!important}
-.nav{background:rgba(255,255,255,.96)!important;box-shadow:0 8px 26px rgba(49,30,83,.08)!important}
-.nav button.active{color:#7138d7!important}
-.field input:focus,.field textarea:focus,.field select:focus{box-shadow:0 0 0 4px #8b59e91b!important}
+.feed-avatar,.profile-house-icon,.profile-field-icon,.house-icon,.rule-icon{background:#f0ebf5!important;color:#806b9f!important}
+.nav{background:rgba(255,255,255,.96)!important;box-shadow:0 8px 24px rgba(49,30,83,.06)!important}
+.nav button.active{color:#806b9f!important}
+.field input:focus,.field textarea:focus,.field select:focus{box-shadow:0 0 0 4px rgba(169,151,194,.16)!important}
 </style></head><body><main class="app"><header class="top"><div class="brand"><div class="logo" aria-label="Логотип"></div><span>Соседи рядом</span></div><div style="display:flex;align-items:center;gap:9px"><button class="notify-trigger" data-tab="notifications" aria-label="Уведомления"><span class="notify-icon" aria-hidden="true">🔔</span><span class="notify-label">Уведомления</span><span class="notify-dot hidden" id="notifyBadge"></span></button><span class="pill" id="demoTag">ДЕМО-РЕЖИМ</span></div></header><section id="screen"></section><div id="navWrap" class="hidden"><nav class="nav"><button data-tab="feed" class="active"><span>⌂</span>Лента</button><button data-tab="board"><span>▤</span>Объявления</button><button data-tab="chat"><span>☏</span>Чаты</button><button data-tab="profile"><span>☺</span>Профиль</button></nav></div></main>
 <script>
 (()=>{'use strict';const KEY='sosedi_pwa_demo_v1';let state={};try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){state={}};const defaults={step:'intro',introSeen:false,introPage:0,phone:'',name:'',address:'',request:'',approved:false,tab:'feed',posts:[],helpItems:[],showHelpComposer:false,helpMode:'need',events:[],showEventComposer:false,polls:[],votedPolls:{},showPollComposer:false,boardFilter:'Все',boardSearch:'',showComposer:false,chats:[],chatDraft:'',profileEdit:false,notifications:[],notificationPrefs:{post:true,chat:true,event:true,poll:true,help:true,report:true},reports:[],showReportComposer:false};state={...defaults,...state};state.reports=Array.isArray(state.reports)?state.reports:[];state.notifications=Array.isArray(state.notifications)?state.notifications:[];const $=s=>document.querySelector(s);const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const maskPhone=s=>{const d=String(s||'').replace(/\\D/g,'');return d.length<7?'Номер скрыт':`+${d.slice(0,1)} ${d.slice(1,4)} ***-${d.slice(-2)}`};const screen=$('#screen');const addNotice=(type,title,message,target)=>{state.notificationPrefs=state.notificationPrefs&&typeof state.notificationPrefs==='object'?state.notificationPrefs:{post:true,chat:true,event:true,poll:true,help:true,report:true};if(state.notificationPrefs[type]===false)return;state.notifications=Array.isArray(state.notifications)?state.notifications:[];state.notifications.unshift({id:String(Date.now())+Math.random().toString(16).slice(2,6),type,title,message,target,created:new Date().toLocaleString('ru-RU'),read:false});state.notifications=state.notifications.slice(0,60)};const unreadCount=()=>state.notifications.filter(n=>!n.read).length;
