@@ -288,6 +288,13 @@ button.btn.ghost.profile-exit[data-action="reset"] *{
 .profile-photo-actions{margin:7px 0 12px;gap:7px}
 .profile-card .field{margin:9px 0 13px}
 .profile-readonly{padding:11px 12px;margin:9px 0 4px}
+
+/* Компактное приветствие в ленте дома */
+.feed-card{padding:13px;margin:9px 0;border-radius:20px}
+.feed-welcome{gap:10px;align-items:center}
+.feed-avatar{width:39px;height:39px;border-radius:14px;font-size:20px}
+.feed-welcome b{font-size:15px;line-height:1.25;display:block}
+.feed-welcome p{font-size:11px;line-height:1.35;margin-top:3px}
 </style></head><body><main class="app"><header class="top"><div class="brand"><div class="logo" aria-label="Логотип"></div><span>Соседи рядом</span></div><div style="display:flex;align-items:center;gap:9px"><button class="notify-trigger" data-tab="notifications" aria-label="Уведомления"><span class="notify-icon" aria-hidden="true">🔔</span><span class="notify-label">Уведомления</span><span class="notify-dot hidden" id="notifyBadge"></span></button><span class="pill" id="demoTag">ДЕМО-РЕЖИМ</span></div></header><section id="screen"></section><div id="navWrap" class="hidden"><nav class="nav" aria-label="Основная навигация">
 <button data-tab="feed" class="active"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 10 8.5-7 8.5 7v10.5H3.5z"/><path d="M9 20.5v-7h6v7"/></svg></span><span class="nav-label">Лента</span></button>
 <button data-tab="board"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a2 2 0 0 1 2 2v15H4v-15a2 2 0 0 1 2-2Z"/><path d="M8 8h8M8 12h8M8 16h6"/></svg></span><span class="nav-label">Объявления</span></button>
